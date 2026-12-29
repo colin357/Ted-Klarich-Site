@@ -105,7 +105,7 @@ Any static host works — GitHub Pages, Netlify, Vercel, Cloudflare Pages, or dr
 folder on existing hosting. There's nothing to build.
 
 For GitHub Pages: Settings → Pages → deploy from the branch root. Then update the
-`<link rel="canonical">` on `index.html` (currently `https://www.tedklarich.com/`) and the
+`<link rel="canonical">` on `index.html` (currently `https://www.mortgageted.org/`) and the
 Open Graph tags to the real domain, and add an OG image once a landscape photo exists.
 
 ## Notes on the build
